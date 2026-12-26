@@ -37,6 +37,6 @@
     "small"
   ],
   "devDependencies": {
-    "sass": "^1.78.0"
+    "sass": "^2.3.0"
   }
 }
